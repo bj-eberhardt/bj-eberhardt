@@ -1,4 +1,54 @@
-### Featured projects
+<div align="center">
+  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Winkende Figur" />
+</div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://coolreadme.xyz/api/projects-gallery?user=bj-eberhardt&repos=office-zero%2Clove-shuffle%2C60-sekunden%2Ctruedesire%2Czufalls-klingelton%2Cwizard-scorecard&copy=%7B%22office-zero%22%3A%22Open%20repository%20on%20GitHub%22%2C%22love-shuffle%22%3A%22Eine%20kleine%20Web-App%20f%C3%BCr%20Paare%20mit%20romantischen%20Fragen%20die%20Gespr%C3%A4che%20anregen.%22%2C%2260-sekunden%22%3A%22A%20love%20game%20with%2060%20second%20challenges%22%2C%22truedesire%22%3A%22Games%20for%20lovers%20-%20each%20one%20answers%20questions%2C%20only%20matches%20are%20shown!%22%2C%22zufalls-klingelton%22%3A%22Android%20app%20changing%20the%20system%20ringtone%20after%20every%20call%20or%20on%20every%20day.%22%2C%22wizard-scorecard%22%3A%22Scorecard%20for%20the%20board%20game%20%5C%22Wizard%5C%22%20as%20Webapp%22%7D&layout=spotlight&theme=dark"><img alt="Featured projects" src="https://coolreadme.xyz/api/projects-gallery?user=bj-eberhardt&repos=office-zero%2Clove-shuffle%2C60-sekunden%2Ctruedesire%2Czufalls-klingelton%2Cwizard-scorecard&copy=%7B%22office-zero%22%3A%22Open%20repository%20on%20GitHub%22%2C%22love-shuffle%22%3A%22Eine%20kleine%20Web-App%20f%C3%BCr%20Paare%20mit%20romantischen%20Fragen%20die%20Gespr%C3%A4che%20anregen.%22%2C%2260-sekunden%22%3A%22A%20love%20game%20with%2060%20second%20challenges%22%2C%22truedesire%22%3A%22Games%20for%20lovers%20-%20each%20one%20answers%20questions%2C%20only%20matches%20are%20shown!%22%2C%22zufalls-klingelton%22%3A%22Android%20app%20changing%20the%20system%20ringtone%20after%20every%20call%20or%20on%20every%20day.%22%2C%22wizard-scorecard%22%3A%22Scorecard%20for%20the%20board%20game%20%5C%22Wizard%5C%22%20as%20Webapp%22%7D&layout=spotlight&theme=light"></picture>
+<div align="center">
+  <a href="https://github.com/bj-eberhardt/office-zero"><img src="https://img.shields.io/badge/Office_Zero-181717?logo=github&logoColor=white&style=for-the-badge" alt="Office Zero" /></a>
+  <a href="https://github.com/bj-eberhardt/wizard-scorecard"><img src="https://img.shields.io/badge/Wizard_Scorecard-181717?logo=github&logoColor=white&style=for-the-badge" alt="Wizard Scorecard" /></a>
+  <a href="https://github.com/bj-eberhardt/love-dice"><img src="https://img.shields.io/badge/Love_Dice-181717?logo=github&logoColor=white&style=for-the-badge" alt="Love Dice" /></a>
+  <a href="https://github.com/bj-eberhardt/love-shuffle"><img src="https://img.shields.io/badge/Love_Shuffle-181717?logo=github&logoColor=white&style=for-the-badge" alt="Love Shuffle" /></a>
+  <a href="https://github.com/bj-eberhardt/60-sekunden"><img src="https://img.shields.io/badge/60_Sekunden-181717?logo=github&logoColor=white&style=for-the-badge" alt="60 Sekunden" /></a>
+  <a href="https://github.com/bj-eberhardt/truedesire"><img src="https://img.shields.io/badge/TrueDesire-181717?logo=github&logoColor=white&style=for-the-badge" alt="TrueDesire" /></a>
+  <a href="https://github.com/bj-eberhardt/entsperr-waechter"><img src="https://img.shields.io/badge/Entsperr--Wächter-181717?logo=android&logoColor=white&style=for-the-badge" alt="Entsperr-Wächter für Android" /></a>
+  <a href="https://github.com/bj-eberhardt/zufalls-klingelton"><img src="https://img.shields.io/badge/Zufalls--Klingelton-181717?logo=android&logoColor=white&style=for-the-badge" alt="Zufalls-Klingelton für Android" /></a>
+</div>
 
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=bj-eberhardt.bj-eberhardt" alt="Profilaufrufe" />
+</div>
+
+<h1 align="center">Hey, willkommen auf meinem Profil 👋</h1>
+
+### 👩‍💻 Über mich
+
+Ich komme aus dem Norden Deutschlands und arbeite als Software Engineer.
+
+- ⚡ In meiner Freizeit reise ich, mache Sport, code, backe und koche.
+
+### 🛠 Sprachen und Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white&style=for-the-badge" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Micronaut-FFFFFF?logo=micronaut&logoColor=black&style=for-the-badge" alt="Micronaut" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" alt="HTML5" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white&style=for-the-badge" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge" alt="React" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=for-the-badge" alt="GitHub Actions" />
+</p>
+
+### ⭐ Meine Lieblingsprojekte
+
+- [Office Zero](https://github.com/bj-eberhardt/office-zero)
+- [Wizard Scorecard](https://github.com/bj-eberhardt/wizard-scorecard)
+- [Love Dice](https://github.com/bj-eberhardt/love-dice)
+- [Love Shuffle](https://github.com/bj-eberhardt/love-shuffle)
+- [60 Sekunden](https://github.com/bj-eberhardt/60-sekunden)
+- [TrueDesire](https://github.com/bj-eberhardt/truedesire)
+- Android: [Entsperr-Wächter](https://github.com/bj-eberhardt/entsperr-waechter) · [Zufalls-Klingelton](https://github.com/bj-eberhardt/zufalls-klingelton)
+
+### 🔥 GitHub-Statistiken
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=bj-eberhardt&locale=de&mode=daily&theme=dark&hide_border=false&border_radius=5" height="220" alt="GitHub-Aktivitätsserie" />
+</div>
